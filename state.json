@@ -24,7 +24,8 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-wading-jackets",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-do-water-temperatures-affect-fly-fishing-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/belize-vs-bahamas-vs-christmas-island-bonefish",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost"
   ],
   "queue": [
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chasing-native-trout-overlooked-water-fly-fishing-insider-podcast",
@@ -861,14 +862,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/peacock-bass-tigerfish-jeff-currier-fly-fishing-insider-podcast",
-      "title": "Peacock Bass and Tigerfish on the Fly: Jungle Tips from Jeff Currier | Fly Fishing Insider Podcast, Blog and Shop",
-      "summary": "Jeff Currier's practical advice for peacock bass and tigerfish: popper-and-streamer teamwork, bright flies, strong leaders and choosing a hosted trip.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_72b09fb2-fd30-4630-9630-12d66be143d7.jpg?v=1793721064",
-      "pubDate": "Thu, 12 Nov 2026 21:55:55 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/peacock-bass-tigerfish-jeff-currier-fly-fishing-insider-podcast#202611122155"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-fly-tying-checklist",
       "title": "Fly Tying Materials List - 25 Winter Tools and Materials",
       "summary": "A fly tying materials list for winter: the vise, tools, hooks, beads, dubbing, hackle and UV resin to stock now, plus the flies to tie for a winter trout box.",
@@ -1099,6 +1092,14 @@
       "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
       "pubDate": "Sat, 28 Nov 2026 16:25:20 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost#202611281625"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost",
+      "title": "New Zealand Fly Fishing Trip Cost: Lodge, Licence, Tips",
+      "summary": "What a New Zealand fly fishing trip costs: Owen River Lodge weeks from $6,860, the NZ$37 day licence, flights to Nelson, tips and the best months.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/frontiers-owen-river-smiling-brown-trout.jpg?v=1795832794",
+      "pubDate": "Sat, 28 Nov 2026 22:15:16 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost#202611282215"
     }
   ],
   "seen_new": [
@@ -1285,6 +1286,7 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-fly-fishing-lessons-from-guides",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-wading-jackets",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/belize-vs-bahamas-vs-christmas-island-bonefish",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost"
   ]
 }
