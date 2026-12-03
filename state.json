@@ -35,7 +35,8 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rising-replacement-net-bag-sizes",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rubber-vs-nylon-landing-net-bags",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost"
   ],
   "queue": [
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chasing-native-trout-overlooked-water-fly-fishing-insider-podcast",
@@ -872,14 +873,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/grayling-char-and-alpine-natives-a-high-country-species-guide",
-      "title": "Grayling, Char, and Alpine Natives: A High-Country Species Guide",
-      "summary": "Above the treeline and along the cold edges of the map, tenkara returns to its roots. Grayling rising in a tundra-influenced lake outlet, char in a high cirque lake, and small native trout in a chain of alpine beaver ponds are fish of short seasons, cold water, and short casts. Tenkara Addict's multi-species video work",
-      "image": "http://ffipodcast.com/cdn/shop/articles/Underwater_Arctic_Grayling.jpg?v=1794525717",
-      "pubDate": "Sun, 22 Nov 2026 15:42:46 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/grayling-char-and-alpine-natives-a-high-country-species-guide#202611221542"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-flats-fly-fishing-tips",
       "title": "Saltwater Flats Fly Fishing Tips: Bonefish to Permit",
       "summary": "22 saltwater flats fly fishing tips from Fly Fishing Insider Podcast guests, covering gear, leaders and tactics for bonefish, tarpon, permit and redfish.",
@@ -1110,6 +1103,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/1_2f3ac189-064d-4fa6-9bbc-b9e34057b434.jpg?v=1794232164",
       "pubDate": "Wed, 02 Dec 2026 18:32:26 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies#202612021832"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost",
+      "title": "Patagonia Fly Fishing Trip Cost: Lodge, Licence, Flights",
+      "summary": "What a Patagonia fly fishing trip costs: Kau Tapen on the R\u00edo Grande from $12,950 a week, the US$595 licence, flights, tips, gear and the best months.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/frontiers-kau-tapen-sea-run-brown-smiles.jpg?v=1795832696",
+      "pubDate": "Thu, 03 Dec 2026 09:28:17 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost#202612030928"
     }
   ],
   "seen_new": [
@@ -1307,6 +1308,7 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rising-replacement-net-bag-sizes",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rubber-vs-nylon-landing-net-bags",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost"
   ]
 }
