@@ -36,7 +36,8 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rubber-vs-nylon-landing-net-bags",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/alaska-fly-fishing-trip-cost"
   ],
   "queue": [
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chasing-native-trout-overlooked-water-fly-fishing-insider-podcast",
@@ -873,14 +874,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-flats-fly-fishing-tips",
-      "title": "Saltwater Flats Fly Fishing Tips: Bonefish to Permit",
-      "summary": "22 saltwater flats fly fishing tips from Fly Fishing Insider Podcast guests, covering gear, leaders and tactics for bonefish, tarpon, permit and redfish.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-saltwater-fish-275.jpg?v=1790900512",
-      "pubDate": "Sun, 22 Nov 2026 21:19:46 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-flats-fly-fishing-tips#202611222119"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-guide-vs-outfitter",
       "title": "Fly Fishing Guide vs. Outfitter: The Difference | FFIP",
       "summary": "Guide or outfitter? What each does, who holds the license, insurance and permits, and how a new fly fishing guide works up to running an outfitter.",
@@ -1111,6 +1104,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/frontiers-kau-tapen-sea-run-brown-smiles.jpg?v=1795832696",
       "pubDate": "Thu, 03 Dec 2026 09:28:17 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost#202612030928"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/alaska-fly-fishing-trip-cost",
+      "title": "Alaska Fly Fishing Trip Cost: Lodge, Licence and Tips",
+      "summary": "What an Alaska fly fishing trip costs: a Bristol Bay fly-out week from $14,950, Kenai guided days from $300, licence fees, flights, tips and gear.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/frontiers-bristol-bay-jet-boat_32a77a0f-0787-43ec-b6eb-0a7a18ab3f04.jpg?v=1795832646",
+      "pubDate": "Thu, 03 Dec 2026 17:32:55 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/alaska-fly-fishing-trip-cost#202612031732"
     }
   ],
   "seen_new": [
@@ -1309,6 +1310,7 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rubber-vs-nylon-landing-net-bags",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-steelhead-flies",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/alaska-fly-fishing-trip-cost"
   ]
 }
