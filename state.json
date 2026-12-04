@@ -40,10 +40,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/alaska-fly-fishing-trip-cost",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chasing-native-trout-overlooked-water-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/phil-rowley-stillwater-tactics-depth-pace-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-fly-fishing-podcast-episodes"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-fly-fishing-podcast-episodes",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/why-fish-are-wary-fly-fishing-insider-podcast"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/why-fish-are-wary-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/munich-europe-fly-fishing-road-trip-marble-trout-huchen-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tippet-rings-knots-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing",
@@ -854,14 +854,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/first-season-after-guide-school-new-guide-lessons",
-      "title": "Your First Season as a New Fly Fishing Guide | FFIP",
-      "summary": "What a new fly fishing guide's first season feels like: Zach Lassek on first-year nerves, backup runs on a crowded Provo River, and tools to carry.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/hqdefault_a60b08bb-d0a4-4f61-8469-b8429c89d55d.jpg?v=1795396719",
-      "pubDate": "Tue, 24 Nov 2026 07:06:52 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/first-season-after-guide-school-new-guide-lessons#202611240706"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/guide-school-vs-working-your-way-into-guiding",
       "title": "Guide School vs Working Your Way Into Guiding | FFIP",
       "summary": "Two real paths into fly fishing guiding: Michael Mathews worked his way in through ranch work and shuttles; Mac Brown's students go through guide school.",
@@ -1092,6 +1084,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_61bda64c-6e9c-4716-a9c9-d23dbb16b3e1.jpg?v=1794232032",
       "pubDate": "Fri, 04 Dec 2026 16:26:21 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-fly-fishing-podcast-episodes#202612041626"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/why-fish-are-wary-fly-fishing-insider-podcast",
+      "title": "Why Trout are Wary When Fly Fishing",
+      "summary": "Knowing why trout are wary when fishing is more than expected. Understanding sensory systems drastically changes the game.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/DSC_1044.jpg?v=1698980625",
+      "pubDate": "Fri, 04 Dec 2026 22:46:52 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/why-fish-are-wary-fly-fishing-insider-podcast#202612042246"
     }
   ],
   "seen_new": [
