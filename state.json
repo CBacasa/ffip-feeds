@@ -43,10 +43,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-fly-fishing-podcast-episodes",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/why-fish-are-wary-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/munich-europe-fly-fishing-road-trip-marble-trout-huchen-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tippet-rings-knots-fly-fishing-insider-podcast-blog-and-shop"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tippet-rings-knots-fly-fishing-insider-podcast-blog-and-shop",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-nymphing-mono-rig-setup-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/five-fly-fishing-books-to-read-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/long-line-tenkara-fishing-18-to-25-foot-lines-without-losing-fish",
@@ -854,14 +854,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-a-week-at-fly-fishing-guide-school-covers",
-      "title": "What Fly Fishing Guide School Covers | FFIP",
-      "summary": "Mac Brown, a pioneer of fly fishing guide schools, breaks down what a guide school week teaches: casting mechanics, rowing, whitewater and the business side.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/hqdefault_a61622c7-9654-4e23-a80d-7daba91711a5.jpg?v=1795396605",
-      "pubDate": "Wed, 25 Nov 2026 05:41:37 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-a-week-at-fly-fishing-guide-school-covers#202611250541"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-fly-fishing-lessons-from-guides",
       "title": "Saltwater Fly Fishing Tips - 12 Lessons from Flats Guides",
       "summary": "Saltwater fly fishing tips from Fly Fishing Insider Podcast guests: fighting angles, leaders, permit flies, DIY scouting and better questions for your guide.",
@@ -1092,6 +1084,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/tippet-rings-knots-cover.png?v=1789668208",
       "pubDate": "Sat, 05 Dec 2026 16:38:00 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tippet-rings-knots-fly-fishing-insider-podcast-blog-and-shop#202612051638"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing",
+      "title": "Winter Tenkara Complete Guide: Tailwaters, Rigs, Safety, and Clothing",
+      "summary": "Winter tenkara is not a toughness contest. It is a short, deliberate session on the right water, in the warmest hours, with a simple rig, warm clothing, and a clear decision about when to stop. Fished that way, winter gives you empty banks, feeding fish in predictable lanes, and the most technical fixed-line presentati",
+      "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
+      "pubDate": "Sat, 05 Dec 2026 22:29:27 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing#202612052229"
     }
   ],
   "seen_new": [
