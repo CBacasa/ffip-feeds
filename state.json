@@ -44,10 +44,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/why-fish-are-wary-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/munich-europe-fly-fishing-road-trip-marble-trout-huchen-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tippet-rings-knots-fly-fishing-insider-podcast-blog-and-shop",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-nymphing-mono-rig-setup-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-nymphing-mono-rig-setup-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/five-fly-fishing-books-to-read-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/long-line-tenkara-fishing-18-to-25-foot-lines-without-losing-fish",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-rio-grande-tierra-del-fuego-fly-fishing-insider-podcast-blog-and-shop",
@@ -854,14 +854,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-fly-fishing-lessons-from-guides",
-      "title": "Saltwater Fly Fishing Tips - 12 Lessons from Flats Guides",
-      "summary": "Saltwater fly fishing tips from Fly Fishing Insider Podcast guests: fighting angles, leaders, permit flies, DIY scouting and better questions for your guide.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-saltwater-fish-275_3d36f103-c231-4b3a-a607-a5c2bd9134fe.jpg?v=1794232057",
-      "pubDate": "Wed, 25 Nov 2026 18:12:29 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/saltwater-fly-fishing-lessons-from-guides#202611251812"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/become-a-fly-fishing-guide-on-a-budget",
       "title": "Become a Fly Fishing Guide on a Budget: Real Lessons",
       "summary": "A Montana guide worked his way from ranch hand to the oars while playing college football. Here is how to start guiding without a big gear budget.",
@@ -1092,6 +1084,14 @@
       "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
       "pubDate": "Sat, 05 Dec 2026 22:29:27 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing#202612052229"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-nymphing-mono-rig-setup-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "Tight Line Nymphing Mono Rig Setup: Build It, Fish It",
+      "summary": "Tight line nymphing works because a mono rig removes fly line sag. Get the exact leader build, how to read the sighter, and when to switch rigs.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/tight-line-nymphing-mono-rig-cover-landscape_c7447eea-2a54-4949-851b-e3e7d9e41bf8.png?v=1789785986",
+      "pubDate": "Sun, 06 Dec 2026 04:18:44 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-nymphing-mono-rig-setup-fly-fishing-insider-podcast-blog-and-shop#202612060418"
     }
   ],
   "seen_new": [
