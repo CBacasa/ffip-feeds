@@ -47,10 +47,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/winter-tenkara-complete-guide-tailwaters-rigs-ice-safety-and-clothing",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-nymphing-mono-rig-setup-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/five-fly-fishing-books-to-read-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/long-line-tenkara-fishing-18-to-25-foot-lines-without-losing-fish"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/long-line-tenkara-fishing-18-to-25-foot-lines-without-losing-fish",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-rio-grande-tierra-del-fuego-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-rio-grande-tierra-del-fuego-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/leading-nymphs-on-a-tight-line-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
@@ -854,14 +854,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-big-hole-river-montana-fly-fishing-insider-podcast-blog-and-shop",
-      "title": "Fly Fishing the Big Hole River Montana - Hatches & Rules",
-      "summary": "Big Hole River hatch timing, the catch-and-release rules below Dickie Bridge, weekend nonresident float closures, hoot-owl risk and real lodge costs.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-destination-hero-bighole.jpg?v=1795556317",
-      "pubDate": "Thu, 26 Nov 2026 17:54:22 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-big-hole-river-montana-fly-fishing-insider-podcast-blog-and-shop#202611261754"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/heather-hodson-united-women-on-the-fly-community-fly-fishing-insider-podcast",
       "title": "Heather Hodson and United Women on the Fly | Fly Fishing Insider Podcast, Blog and Shop",
       "summary": "Heather Hodson, founder of United Women on the Fly, on casting practice, mentorship, choosing welcoming guides and why community keeps anglers fishing.",
@@ -1092,6 +1084,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/973261339_68c395e44d_b.jpg?v=1794525646",
       "pubDate": "Sun, 06 Dec 2026 22:29:48 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/long-line-tenkara-fishing-18-to-25-foot-lines-without-losing-fish#202612062229"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-rio-grande-tierra-del-fuego-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "Fly Fishing Tierra del Fuego - Rio Grande Sea-Run Browns",
+      "summary": "The Rio Grande sea-run brown trout season runs November 1 to April 19, catch-and-release only. Costs, the permit system, and an honest take on the fishing.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-destination-hero-riogrande.jpg?v=1795556321",
+      "pubDate": "Mon, 07 Dec 2026 04:40:21 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-rio-grande-tierra-del-fuego-fly-fishing-insider-podcast-blog-and-shop#202612070440"
     }
   ],
   "seen_new": [
