@@ -51,10 +51,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-rio-grande-tierra-del-fuego-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/cheap-ways-into-fly-fishing-guiding",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/leading-nymphs-on-a-tight-line-fly-fishing-insider-podcast-blog-and-shop",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-do-water-temperatures-affect-fly-fishing-fly-fishing-insider-podcast",
-      "title": "How Do Water Temperatures Affect Fly Fishing",
-      "summary": "Knowing how metabolic feeding temperatures affect fishing is invaluable. Doing this can change your approach altogether.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/Screenshot_2023-12-08_at_3.20.20_PM.png?v=1702081663",
-      "pubDate": "Fri, 27 Nov 2026 23:45:47 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-do-water-temperatures-affect-fly-fishing-fly-fishing-insider-podcast#202611272345"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/belize-vs-bahamas-vs-christmas-island-bonefish",
       "title": "Belize vs Bahamas vs Christmas Island: Bonefish Trips",
       "summary": "Belize vs Bahamas vs Christmas Island for bonefish: starting prices, travel, minimum stays, other species, best months and who each trip suits best.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/Zebra-Black-Nymph-3-Sizes-Set-of-12-Fly-Fishing-Flies.jpg?v=1792615137",
       "pubDate": "Tue, 08 Dec 2026 08:37:34 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns#202612080837"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "Dry Fly Refusals: Diagnose Drag, Size, Tippet and Timing",
+      "summary": "Stop guessing at dry fly refusals. Check drag, fly size, silhouette, tippet, angle and timing in this order and turn selective trout into eaters.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/dry-fly-refusals-cover-landscape_f6248845-1ae6-429c-bf8b-7f70f603f8dd.png?v=1789787474",
+      "pubDate": "Tue, 08 Dec 2026 19:48:59 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop#202612081948"
     }
   ],
   "seen_new": [
