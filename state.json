@@ -54,10 +54,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-gear-upgrades-wishlist",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-is-tenkara-a-western-fly-anglers-10-minute-translation",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-trippin-on-trout-videos",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost",
-      "title": "New Zealand Fly Fishing Trip Cost: Lodge, Licence, Tips",
-      "summary": "What a New Zealand fly fishing trip costs: Owen River Lodge weeks from $6,860, the NZ$37 day licence, flights to Nelson, tips and the best months.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/frontiers-owen-river-smiling-brown-trout.jpg?v=1795832794",
-      "pubDate": "Sat, 28 Nov 2026 22:15:16 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost#202611282215"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/iceland-fly-fishing-trip-cost",
       "title": "Iceland Fly Fishing Trip Cost: Rods, Slots and Extras",
       "summary": "What an Iceland fly fishing trip costs: salmon rods from \u00a31,500 per three-day slot, how slots work, gear disinfection, flights, tips and best months.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/fly-fishing-for-bonefish-flats-hero.jpg?v=1786826023",
       "pubDate": "Wed, 09 Dec 2026 07:58:53 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats#202612090758"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout",
+      "title": "Winter Flies for Trout - 12 Best Patterns for Cold Water",
+      "summary": "The best winter flies for trout: Zebra Midges, egg patterns, San Juan Worms, small BWO nymphs, Griffith's Gnats and a slow Woolly Bugger, plus how to fish them.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/Zebra-Asst-Black-Fly-Fishing-Flies.jpg?v=1792615864",
+      "pubDate": "Wed, 09 Dec 2026 22:46:32 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout#202612092246"
     }
   ],
   "seen_new": [
