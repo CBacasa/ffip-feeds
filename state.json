@@ -53,10 +53,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/leading-nymphs-on-a-tight-line-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-gear-upgrades-wishlist",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-is-tenkara-a-western-fly-anglers-10-minute-translation",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost",
-      "title": "Seychelles Fly Fishing Trip Cost: Atolls, Levy and Tips",
-      "summary": "What a Seychelles fly fishing trip costs: Alphonse weeks from $15,280, the $266 conservation levy, published tip guidance, flights, gear and seasons.",
-      "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
-      "pubDate": "Sat, 28 Nov 2026 16:25:20 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost#202611281625"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/new-zealand-fly-fishing-trip-cost",
       "title": "New Zealand Fly Fishing Trip Cost: Lodge, Licence, Tips",
       "summary": "What a New Zealand fly fishing trip costs: Owen River Lodge weeks from $6,860, the NZ$37 day licence, flights to Nelson, tips and the best months.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/IMG_5019.jpg?v=1757697843",
       "pubDate": "Wed, 09 Dec 2026 01:28:42 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast#202612090128"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats",
+      "title": "Fly Fishing for Bonefish - Spotting Fish on the Flats",
+      "summary": "Fly fishing for bonefish starts with seeing them. Learn to read nervous water, judge your lead, work a shrimp fly, and fight bonefish rod-high on the flats.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/fly-fishing-for-bonefish-flats-hero.jpg?v=1786826023",
+      "pubDate": "Wed, 09 Dec 2026 07:58:53 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats#202612090758"
     }
   ],
   "seen_new": [
