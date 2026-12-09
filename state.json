@@ -52,10 +52,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/cheap-ways-into-fly-fishing-guiding",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/leading-nymphs-on-a-tight-line-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-gear-upgrades-wishlist",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/belize-vs-bahamas-vs-christmas-island-bonefish",
-      "title": "Belize vs Bahamas vs Christmas Island: Bonefish Trips",
-      "summary": "Belize vs Bahamas vs Christmas Island for bonefish: starting prices, travel, minimum stays, other species, best months and who each trip suits best.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-guide-02-andros.jpg?v=1795832898",
-      "pubDate": "Sat, 28 Nov 2026 04:59:26 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/belize-vs-bahamas-vs-christmas-island-bonefish#202611280459"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/seychelles-fly-fishing-trip-cost",
       "title": "Seychelles Fly Fishing Trip Cost: Atolls, Levy and Tips",
       "summary": "What a Seychelles fly fishing trip costs: Alphonse weeks from $15,280, the $266 conservation levy, published tip guidance, flights, gear and seasons.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/dry-fly-refusals-cover-landscape_f6248845-1ae6-429c-bf8b-7f70f603f8dd.png?v=1789787474",
       "pubDate": "Tue, 08 Dec 2026 19:48:59 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop#202612081948"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast",
+      "title": "Saltwater Fly Fishing Glossary: Terms Explained",
+      "summary": "Master saltwater fly fishing with our essential glossary. Understand key terms like gunwale, port, and tide.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/IMG_5019.jpg?v=1757697843",
+      "pubDate": "Wed, 09 Dec 2026 01:28:42 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast#202612090128"
     }
   ],
   "seen_new": [
