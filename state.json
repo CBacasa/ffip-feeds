@@ -56,10 +56,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-saltwater-fly-fishing-glossary-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-for-bonefish-on-the-flats",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-winter-flies-for-trout",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-gear-upgrades-wishlist"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-gear-upgrades-wishlist",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-is-tenkara-a-western-fly-anglers-10-minute-translation"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-is-tenkara-a-western-fly-anglers-10-minute-translation",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-trippin-on-trout-videos",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/mending-how-to-think-about-it-when-fly-fishing-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/zoom-rods-convenience-vs-action-at-every-length-what-to-check-before-you-buy",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rising-nets-compared-which-size-do-you-need",
-      "title": "Rising Nets Compared: Brookie vs Lunker vs Boat Sizes",
-      "summary": "Which Rising landing net size do you need? Compare Brookie, Lunker, Boat and Travel nets: hoop, bag depth, handles, weight and price. Made in Francis, Utah.",
-      "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
-      "pubDate": "Sun, 29 Nov 2026 16:32:01 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rising-nets-compared-which-size-do-you-need#202611291632"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/lid-rig-3-0-vs-simms-pro-nipper",
       "title": "Lid Rig 3.0 vs Simms Pro Nipper: Magnetic Nippers Compared",
       "summary": "Lid Rig 3.0 vs Simms Pro Nipper: price, magnetic spring, replaceable jaws and carry compared, plus how to set up a magnetic hat-brim nipper system.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/MWDW021-1-Meridian-Z-Wader.jpg?v=1792615177",
       "pubDate": "Thu, 10 Dec 2026 05:59:07 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-gear-upgrades-wishlist#202612100559"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-is-tenkara-a-western-fly-anglers-10-minute-translation",
+      "title": "What Is Tenkara? A Western Fly Angler's 10-Minute Translation",
+      "summary": "If you already fly fish with a reel, tenkara will look familiar and strange at the same time. It is fly fishing with a long telescoping rod, a line tied to the rod tip, and a fly, but no reel, no guides to thread, and no line to strip in or shoot. This translation explains what changes, what stays the same, and why tha",
+      "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
+      "pubDate": "Thu, 10 Dec 2026 11:35:12 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-is-tenkara-a-western-fly-anglers-10-minute-translation#202612101135"
     }
   ],
   "seen_new": [
