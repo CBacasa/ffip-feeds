@@ -62,10 +62,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/mending-how-to-think-about-it-when-fly-fishing-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/zoom-rods-convenience-vs-action-at-every-length-what-to-check-before-you-buy",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dead-drift-masterclass-keeping-line-off-the-water-across-conflicting-currents",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-makes-a-fly-rod-better-rod-design-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat",
-      "title": "Best Landing Net for Wading vs a Drift Boat (Sizing Guide)",
-      "summary": "Wading or floating? Compare landing net handle length, hoop size and bag depth for each, with Rising Brookie, Lunker and Boat Net picks and specs.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/Boat_Moss.jpg?v=1795960776",
-      "pubDate": "Wed, 02 Dec 2026 05:01:40 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat#202612020501"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rubber-vs-nylon-landing-net-bags",
       "title": "Rubber vs Nylon Landing Nets: Best for Catch and Release",
       "summary": "Rubber vs nylon landing net bags compared: fish injury research, hook tangles, weight and durability, plus which Rising rubber net fits how you fish.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/bahamas-bonefish-trip-cost-breakdown.jpg?v=1790103386",
       "pubDate": "Sat, 12 Dec 2026 07:53:52 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown#202612120753"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast",
+      "title": "Learning Fly Fishing Through Curiosity: Andy Selvig | Fly Fishing Insider Podcast, Blog and Shop",
+      "summary": "Andy Selvig's path from bug-collecting kid to steelhead and trout angler shows how curiosity, mentors and fly tying make you a better fisherman.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_dc00de18-9f84-470b-b382-8a9a8934b060.jpg?v=1793182510",
+      "pubDate": "Sat, 12 Dec 2026 12:29:22 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast#202612121229"
     }
   ],
   "seen_new": [
