@@ -61,10 +61,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-trippin-on-trout-videos",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/mending-how-to-think-about-it-when-fly-fishing-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/zoom-rods-convenience-vs-action-at-every-length-what-to-check-before-you-buy",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dead-drift-masterclass-keeping-line-off-the-water-across-conflicting-currents"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dead-drift-masterclass-keeping-line-off-the-water-across-conflicting-currents",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-makes-a-fly-rod-better-rod-design-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rising-replacement-net-bag-sizes",
-      "title": "Rising Replacement Net Bag Sizes: Which Bag Fits Your Hoop",
-      "summary": "Rising replacement rubber net bags come in Brookie, Lunker, Boat and Lunker XL sizes. See which bag fits your hoop, the bag depths, prices and how to swap.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/Brookie-NetBagGraphic.png?v=1795960824",
-      "pubDate": "Tue, 01 Dec 2026 12:17:42 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rising-replacement-net-bag-sizes#202612011217"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-landing-net-wading-vs-drift-boat",
       "title": "Best Landing Net for Wading vs a Drift Boat (Sizing Guide)",
       "summary": "Wading or floating? Compare landing net handle length, hoop size and bag depth for each, with Rising Brookie, Lunker and Boat Net picks and specs.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/1920px-Fly_Fishing_at_Seedskadee_National_Wildlife_Refuge__2850264899416_29.jpg?v=1794525723",
       "pubDate": "Sat, 12 Dec 2026 00:50:46 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dead-drift-masterclass-keeping-line-off-the-water-across-conflicting-currents#202612120050"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown",
+      "title": "Bahamas Bonefish Trip Cost - What a Week Really Runs",
+      "summary": "What a Bahamas bonefish trip costs: the full line-item stack from lodge package to flats licence and gratuities, and how to compare it per fishing day.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/bahamas-bonefish-trip-cost-breakdown.jpg?v=1790103386",
+      "pubDate": "Sat, 12 Dec 2026 07:53:52 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown#202612120753"
     }
   ],
   "seen_new": [
