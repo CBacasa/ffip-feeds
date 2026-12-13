@@ -65,10 +65,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-makes-a-fly-rod-better-rod-design-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-tip-library-live-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/following-rays-saltwater-sight-fishing-new-zealand-fly-fishing-insider-podcast",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost",
-      "title": "Patagonia Fly Fishing Trip Cost: Lodge, Licence, Flights",
-      "summary": "What a Patagonia fly fishing trip costs: Kau Tapen on the R\u00edo Grande from $12,950 a week, the US$595 licence, flights, tips, gear and the best months.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/frontiers-kau-tapen-sea-run-brown-smiles.jpg?v=1795832696",
-      "pubDate": "Thu, 03 Dec 2026 09:28:17 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/patagonia-fly-fishing-trip-cost#202612030928"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/alaska-fly-fishing-trip-cost",
       "title": "Alaska Fly Fishing Trip Cost: Lodge, Licence and Tips",
       "summary": "What an Alaska fly fishing trip costs: a Bristol Bay fly-out week from $14,950, Kenai guided days from $300, licence fees, flights, tips and gear.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_17.jpg?v=1713879043",
       "pubDate": "Sun, 13 Dec 2026 06:06:32 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast#202612130606"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review",
+      "title": "Jackery Explorer Power Station Review: Camp Power",
+      "summary": "Hands-on Jackery Explorer power station review: LiFePO4 vs NMC batteries, watt-hours vs watts, pure sine wave output and solar charging at fishing camp.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/jackery-solar-panels-and-generator-ffip-review.jpg?v=1791580662",
+      "pubDate": "Sun, 13 Dec 2026 10:18:58 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review#202612131018"
     }
   ],
   "seen_new": [
