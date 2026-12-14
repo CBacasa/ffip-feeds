@@ -67,10 +67,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-makes-a-fly-rod-better-rod-design-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-tip-library-live-fly-fishing-insider-podcast"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-tip-library-live-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/following-rays-saltwater-sight-fishing-new-zealand-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/roll-cast-mend-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chamois-cleanup-after-fishing-fly-fishing-insider-podcast",
@@ -855,14 +855,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chasing-native-trout-overlooked-water-fly-fishing-insider-podcast",
-      "title": "Chasing Native Trout Across Overlooked Water",
-      "summary": "How to plan a multi-region fly fishing road trip chasing native species like Gila and Apache trout \u2014 lessons from a full-time traveling angler.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_bcbd2520-9372-4cc3-8564-9615fbbfce7f.jpg?v=1785510936",
-      "pubDate": "Thu, 03 Dec 2026 22:19:17 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/chasing-native-trout-overlooked-water-fly-fishing-insider-podcast#202612032219"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/phil-rowley-stillwater-tactics-depth-pace-fly-fishing-insider-podcast",
       "title": "Stillwater Tactics with Phil Rowley | Fly Fishing Insider Podcast, Blog and Shop",
       "summary": "Stillwater lessons from Episode 110 with Phil Rowley: why depth and retrieve speed matter, how the countdown method works, and when to fish attractors.",
@@ -1093,6 +1085,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/KauTapen_Fishing-9.jpg?v=1789011493",
       "pubDate": "Sun, 13 Dec 2026 23:13:17 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips#202612132313"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-tip-library-live-fly-fishing-insider-podcast",
+      "title": "Fly Fishing Tip Library Is Live - 364 Podcast Guest Tips",
+      "summary": "The FFIP Tip Library is live: 364 fly fishing tips from 225 podcast episodes, sorted by region, species, water and topic. Here's how to use it fast.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-tip-library-live-hero_c0a5dce3-e868-42c4-830e-5ad1ff592ae3.jpg?v=1789698472",
+      "pubDate": "Mon, 14 Dec 2026 05:55:38 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-tip-library-live-fly-fishing-insider-podcast#202612140555"
     }
   ],
   "seen_new": [
