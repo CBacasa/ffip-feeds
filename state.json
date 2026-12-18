@@ -80,10 +80,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/formula-for-systematizing-your-cast-for-a-perfect-drift-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/stillwater-strategies-lakes-and-ponds-unlocked",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/car-camping-fly-fishing-faq-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/smallmouth-fly-fishing-three-tactics-jon-ray-fly-fishing-insider-podcast"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/smallmouth-fly-fishing-three-tactics-jon-ray-fly-fishing-insider-podcast",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/black-diamond-solution-1-0-hoody-review"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/black-diamond-solution-1-0-hoody-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/3-holiday-fly-fishing-destinations-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bonefishing-bahamas-island-by-island",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-guide-cost-worth-it",
@@ -856,14 +856,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns",
-      "title": "Tailwater Nymph Patterns: 10 Essential Flies for Trout",
-      "summary": "The tailwater nymph patterns worth carrying: midges, scuds, Baetis, worms and eggs in sizes 16-24, plus the rigging that gets them down to picky trout.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/Zebra-Black-Nymph-3-Sizes-Set-of-12-Fly-Fishing-Flies.jpg?v=1792615137",
-      "pubDate": "Tue, 08 Dec 2026 08:37:34 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tailwater-nymph-patterns#202612080837"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-fly-refusals-six-fixes-fly-fishing-insider-podcast-blog-and-shop",
       "title": "Dry Fly Refusals: Diagnose Drag, Size, Tippet and Timing",
       "summary": "Stop guessing at dry fly refusals. Check drag, fly size, silhouette, tippet, angle and timing in this order and turn selective trout into eaters.",
@@ -1094,6 +1086,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_aad6adf4-3804-4cbb-9ca3-3a18a771162f.jpg?v=1790953872",
       "pubDate": "Thu, 17 Dec 2026 20:02:44 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/smallmouth-fly-fishing-three-tactics-jon-ray-fly-fishing-insider-podcast#202612172002"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/black-diamond-solution-1-0-hoody-review",
+      "title": "Black Diamond Solution 1.0 Hoody Review",
+      "summary": "Black Diamond Solution 1.0 Hoody reviewed for fly fishing: PrimaLoft Gold Cross Core, stretch side panels, and why synthetic insulation beats down when wet.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/black-diamond-synthetic-jacket-ffip-review.jpg?v=1791580580",
+      "pubDate": "Fri, 18 Dec 2026 02:46:09 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/black-diamond-solution-1-0-hoody-review#202612180246"
     }
   ],
   "seen_new": [
