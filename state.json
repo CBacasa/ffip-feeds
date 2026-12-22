@@ -91,10 +91,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/belize-vs-mexico-first-saltwater-fly-fishing-trip",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/father-daughter-stillwater-lessons-katherine-graeme-mulski-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/things-nobody-tells-you-becoming-fly-fishing-guide",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/explore-kenai-day-on-the-kenai-river"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/explore-kenai-day-on-the-kenai-river",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
@@ -857,14 +857,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown",
-      "title": "Bahamas Bonefish Trip Cost - What a Week Really Runs",
-      "summary": "What a Bahamas bonefish trip costs: the full line-item stack from lodge package to flats licence and gratuities, and how to compare it per fishing day.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/bahamas-bonefish-trip-cost-breakdown.jpg?v=1790103386",
-      "pubDate": "Sat, 12 Dec 2026 07:53:52 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bahamas-bonefish-trip-cost-breakdown#202612120753"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/andy-selvig-curiosity-fly-fishing-journey-fly-fishing-insider-podcast",
       "title": "Learning Fly Fishing Through Curiosity: Andy Selvig | Fly Fishing Insider Podcast, Blog and Shop",
       "summary": "Andy Selvig's path from bug-collecting kid to steelhead and trout angler shows how curiosity, mentors and fly tying make you a better fisherman.",
@@ -1095,6 +1087,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/explore-kenai-dallas-voss-guide-kenai-river.jpg?v=1793227768",
       "pubDate": "Mon, 21 Dec 2026 22:45:27 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/explore-kenai-day-on-the-kenai-river#202612212245"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara",
+      "title": "Oral History: The 2009 US Founding Generation of Tenkara",
+      "summary": "Modern American tenkara has a birthday, and it sits in 2009, when Tenkara USA was founded and a Japanese mountain-stream method began its improbable second life in the United States. The people who built that first generation - founders, early writers, first guides and first sceptics-turned-converts - are still able to",
+      "image": "http://ffipodcast.com/cdn/shop/files/FFIP_Logo_with_YouTube_3fb0cd33-34f3-44d5-ae09-88ac35c5eaa8.png?v=1701128379",
+      "pubDate": "Tue, 22 Dec 2026 04:18:05 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara#202612220418"
     }
   ],
   "seen_new": [
