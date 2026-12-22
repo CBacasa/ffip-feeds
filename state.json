@@ -93,10 +93,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/things-nobody-tells-you-becoming-fly-fishing-guide",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/explore-kenai-day-on-the-kenai-river",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/guide-to-selecting-the-perfect-inflatable-paddle-board-for-fly-fishing-anglers-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/troutbum2-fly-fishing-guide-your-gateway-to-park-citys-world-class-waters",
@@ -857,14 +857,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-makes-a-fly-rod-better-rod-design-fly-fishing-insider-podcast",
-      "title": "What Makes a Fly Rod Better: Inside Rod Design",
-      "summary": "Rod designer Fred Contaoi explains how materials, tapers, and intended use decide whether a fly rod actually fishes better, not just casts farther.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_f7277882-86e1-4d45-b14b-124e8829a50c.jpg?v=1785684037",
-      "pubDate": "Sat, 12 Dec 2026 23:23:55 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/what-makes-a-fly-rod-better-rod-design-fly-fishing-insider-podcast#202612122323"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast",
       "title": "Fly Fishing the Colorado River From a Drift Boat",
       "summary": "Trouts guide Zeke Hersh on floating the Colorado River: why eddies hold half your fish, rowing for the drift, and the dry-dropper rig he fishes over an indicator.",
@@ -1095,6 +1087,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/simms-hip-pack-rising-lunker-net-ross-reel-scott-4wt-ffip-review_891cb563-d9f8-4a0f-b2e9-bd6e384b24c4.jpg?v=1791580754",
       "pubDate": "Tue, 22 Dec 2026 15:20:15 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review#202612221520"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "Planning Your First Fly Fishing Trip to Montana",
+      "summary": "What to know before your first Montana fly fishing trip: when to go, which rivers suit a first visit, and what to actually pack.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/Montana_River.png?v=1757295486",
+      "pubDate": "Tue, 22 Dec 2026 21:05:35 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop#202612222105"
     }
   ],
   "seen_new": [
