@@ -94,7 +94,8 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/explore-kenai-day-on-the-kenai-river",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari"
   ],
   "queue": [
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
@@ -857,14 +858,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast",
-      "title": "Fly Fishing the Colorado River From a Drift Boat",
-      "summary": "Trouts guide Zeke Hersh on floating the Colorado River: why eddies hold half your fish, rowing for the drift, and the dry-dropper rig he fishes over an indicator.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_17.jpg?v=1713879043",
-      "pubDate": "Sun, 13 Dec 2026 06:06:32 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-you-fish-the-colorado-from-a-boat-fly-fishing-insider-podcast#202612130606"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review",
       "title": "Jackery Explorer Power Station Review: Camp Power",
       "summary": "Hands-on Jackery Explorer power station review: LiFePO4 vs NMC batteries, watt-hours vs watts, pure sine wave output and solar charging at fishing camp.",
@@ -1095,6 +1088,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/Montana_River.png?v=1757295486",
       "pubDate": "Tue, 22 Dec 2026 21:05:35 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop#202612222105"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari",
+      "title": "Ichiban Kebari and Tenkara Signature Flies | FFIP",
+      "summary": "The Ichiban Kebari, Utah Killer Bug and Killer Bugger: what each tenkara signature fly is, who created it, and how to fish each one well on a fixed line.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/tenkara-42-signature-patterns.jpg?v=1797996923",
+      "pubDate": "Wed, 23 Dec 2026 03:40:17 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari#202612230340"
     }
   ],
   "seen_new": [
@@ -1298,6 +1299,7 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-fly-fishing-podcast-episodes",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/cheap-ways-into-fly-fishing-guiding",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/signs-ready-for-fly-fishing-guide-school",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/things-nobody-tells-you-becoming-fly-fishing-guide"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/things-nobody-tells-you-becoming-fly-fishing-guide",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari"
   ]
 }
