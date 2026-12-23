@@ -96,10 +96,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/guide-to-selecting-the-perfect-inflatable-paddle-board-for-fly-fishing-anglers-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/troutbum2-fly-fishing-guide-your-gateway-to-park-citys-world-class-waters",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bow-and-arrow-sidearm-and-steeple-casts-for-tight-canopy",
@@ -859,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips",
-      "title": "Best Bucket List Fly Fishing Trips - Ranked by Value",
-      "summary": "The best bucket-list fly fishing trips ranked by value instead of price, with the travel tax, the full cost stack and an honest verdict on each.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/KauTapen_Fishing-9.jpg?v=1789011493",
-      "pubDate": "Sun, 13 Dec 2026 23:13:17 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips#202612132313"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-tip-library-live-fly-fishing-insider-podcast",
       "title": "Fly Fishing Tip Library Is Live - 364 Podcast Guest Tips",
       "summary": "The FFIP Tip Library is live: 364 fly fishing tips from 225 podcast episodes, sorted by region, species, water and topic. Here's how to use it fast.",
@@ -1097,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/tenkara-23-pocket-water.jpg?v=1797996876",
       "pubDate": "Wed, 23 Dec 2026 15:15:03 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach#202612231515"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "Fly Casting Mistakes: Diagnose Your Loop With Video Drills",
+      "summary": "Fly casting mistakes like creep and an early stop cause tailing loops and weak casts. Learn to spot both on video and fix them in one 20-minute practice.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/casting-energy-mistakes-cover-landscape-r2.png?v=1789787216",
+      "pubDate": "Wed, 23 Dec 2026 20:56:08 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop#202612232056"
     }
   ],
   "seen_new": [
