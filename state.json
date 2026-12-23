@@ -95,7 +95,8 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/oral-history-the-2009-us-founding-generation-of-tenkara",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/simms-dry-creek-z-hip-pack-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach"
   ],
   "queue": [
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
@@ -858,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review",
-      "title": "Jackery Explorer Power Station Review: Camp Power",
-      "summary": "Hands-on Jackery Explorer power station review: LiFePO4 vs NMC batteries, watt-hours vs watts, pure sine wave output and solar charging at fishing camp.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/jackery-solar-panels-and-generator-ffip-review.jpg?v=1791580662",
-      "pubDate": "Sun, 13 Dec 2026 10:18:58 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/jackery-explorer-portable-power-station-review#202612131018"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/best-bucket-list-fly-fishing-trips",
       "title": "Best Bucket List Fly Fishing Trips - Ranked by Value",
       "summary": "The best bucket-list fly fishing trips ranked by value instead of price, with the travel tax, the full cost stack and an honest verdict on each.",
@@ -1096,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/tenkara-42-signature-patterns.jpg?v=1797996923",
       "pubDate": "Wed, 23 Dec 2026 03:40:17 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari#202612230340"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach",
+      "title": "Tenkara Pocket Water Tactics | FFIP",
+      "summary": "How to read pocket water for tenkara: break the stream into 15-foot squares, fish near to far, match the kebari to each pocket, and move to catch more trout.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/tenkara-23-pocket-water.jpg?v=1797996876",
+      "pubDate": "Wed, 23 Dec 2026 15:15:03 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach#202612231515"
     }
   ],
   "seen_new": [
@@ -1300,6 +1301,7 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/cheap-ways-into-fly-fishing-guiding",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/signs-ready-for-fly-fishing-guide-school",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/things-nobody-tells-you-becoming-fly-fishing-guide",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach"
   ]
 }
