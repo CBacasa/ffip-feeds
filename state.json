@@ -98,10 +98,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/guide-to-selecting-the-perfect-inflatable-paddle-board-for-fly-fishing-anglers-fly-fishing-insider-podcast"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/guide-to-selecting-the-perfect-inflatable-paddle-board-for-fly-fishing-anglers-fly-fishing-insider-podcast",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/troutbum2-fly-fishing-guide-your-gateway-to-park-citys-world-class-waters"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/troutbum2-fly-fishing-guide-your-gateway-to-park-citys-world-class-waters",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/bow-and-arrow-sidearm-and-steeple-casts-for-tight-canopy",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/grundens-wayward-roll-top-backpack-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/when-i-started-water-loading-my-casts-it-changed-how-i-fly-fish-fly-fishing-insider-podcast",
@@ -859,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/following-rays-saltwater-sight-fishing-new-zealand-fly-fishing-insider-podcast",
-      "title": "Following Rays: Saltwater Sight Fishing Tactics",
-      "summary": "Specialist Gian Boysen explains how to follow stingrays to find kingfish and other flats fish, and why casting and preparation matter most.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/hqdefault_7bf14648-e5d4-4797-be6e-60aa26d0efdf.jpg?v=1784992531",
-      "pubDate": "Mon, 14 Dec 2026 11:00:09 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/following-rays-saltwater-sight-fishing-new-zealand-fly-fishing-insider-podcast#202612141100"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/signs-ready-for-fly-fishing-guide-school",
       "title": "Are You Ready for Fly Fishing Guide School? 9 Signs | FFIP",
       "summary": "6 signs you are ready for fly fishing guide school and 3 signs you should wait a season, with honest advice from guides and instructors on the podcast.",
@@ -1097,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/126iRV22VC-photo-sas_0f9ec82f-4766-4757-9e7f-5f4b96446a1e.webp?v=1786673507",
       "pubDate": "Thu, 24 Dec 2026 03:43:44 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/guide-to-selecting-the-perfect-inflatable-paddle-board-for-fly-fishing-anglers-fly-fishing-insider-podcast#202612240343"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/troutbum2-fly-fishing-guide-your-gateway-to-park-citys-world-class-waters",
+      "title": "TroutBum2: Fly Fishing Guides in Park City, Utah",
+      "summary": "A look at TroutBum2, the guide service that opens up Park City's Provo and Weber River fisheries for visiting and local anglers.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/trout-bum-2_8a837c93-a292-4115-97d5-fe268f283464.jpg?v=1761419208",
+      "pubDate": "Thu, 24 Dec 2026 15:08:30 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/troutbum2-fly-fishing-guide-your-gateway-to-park-citys-world-class-waters#202612241508"
     }
   ],
   "seen_new": [
