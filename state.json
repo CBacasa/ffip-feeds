@@ -108,10 +108,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/streamer-first-move-after-the-cast-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-first-five-casts-the-compact-tenkara-stroke-for-western-casters",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/north-country-spiders-meet-kebari-the-english-and-japanese-soft-hackle-connection",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rocky-mountain-west-fly-fishing-tips"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rocky-mountain-west-fly-fishing-tips",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/start-them-on-a-spinning-rod",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-trip-planning-questions-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fish-behavior-fly-fishing-insider-podcast",
@@ -859,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/car-camping-fly-fishing-faq-fly-fishing-insider-podcast",
-      "title": "Car Camping for Fly Fishing: Benefits and Tips",
-      "summary": "Explore the advantages of car camping for fly fishing, including gear access, comfort, and lower physical demands.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/IMG_2464.jpg?v=1756939702",
-      "pubDate": "Thu, 17 Dec 2026 14:39:22 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/car-camping-fly-fishing-faq-fly-fishing-insider-podcast#202612171439"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/smallmouth-fly-fishing-three-tactics-jon-ray-fly-fishing-insider-podcast",
       "title": "Three Ways to Catch Smallmouth on the Fly | Fly Fishing Insider Podcast, Blog and Shop",
       "summary": "Guide Jon Ray breaks smallmouth on the fly into three setups: topwater poppers, intermediate-line streamers, and a bottom-bouncing crayfish rig.",
@@ -1097,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/ffip-scenery-and-lifestyle-freshwater-361.jpg?v=1790900506",
       "pubDate": "Sun, 27 Dec 2026 14:50:49 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rocky-mountain-west-fly-fishing-tips#202612271450"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "How to Cast to Carp - Fly Placement, Leads and the Eat",
+      "summary": "Learn how to cast to carp: which shots to take, how far to lead cruising fish, how depth changes your timing, and how to spot the eat and strip-set.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/ffip-carp-06-cover.jpg?v=1789609956",
+      "pubDate": "Sun, 27 Dec 2026 20:12:28 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop#202612272012"
     }
   ],
   "seen_new": [
