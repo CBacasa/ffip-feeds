@@ -109,10 +109,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-first-five-casts-the-compact-tenkara-stroke-for-western-casters",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/north-country-spiders-meet-kebari-the-english-and-japanese-soft-hackle-connection",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/rocky-mountain-west-fly-fishing-tips",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/start-them-on-a-spinning-rod"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/start-them-on-a-spinning-rod",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-trip-planning-questions-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fish-behavior-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/your-first-tenkara-outfit-cross-brand-kits-for-small-streams-all-round-use-and-big-water",
@@ -859,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/smallmouth-fly-fishing-three-tactics-jon-ray-fly-fishing-insider-podcast",
-      "title": "Three Ways to Catch Smallmouth on the Fly | Fly Fishing Insider Podcast, Blog and Shop",
-      "summary": "Guide Jon Ray breaks smallmouth on the fly into three setups: topwater poppers, intermediate-line streamers, and a bottom-bouncing crayfish rig.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/maxresdefault_aad6adf4-3804-4cbb-9ca3-3a18a771162f.jpg?v=1790953872",
-      "pubDate": "Thu, 17 Dec 2026 20:02:44 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/smallmouth-fly-fishing-three-tactics-jon-ray-fly-fishing-insider-podcast#202612172002"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/black-diamond-solution-1-0-hoody-review",
       "title": "Black Diamond Solution 1.0 Hoody Review",
       "summary": "Black Diamond Solution 1.0 Hoody reviewed for fly fishing: PrimaLoft Gold Cross Core, stretch side panels, and why synthetic insulation beats down when wet.",
@@ -1097,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/ffip-carp-06-cover.jpg?v=1789609956",
       "pubDate": "Sun, 27 Dec 2026 20:12:28 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/carp-fly-presentation-fly-fishing-insider-podcast-blog-and-shop#202612272012"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/start-them-on-a-spinning-rod",
+      "title": "Spinning Rod vs Fly Rod for Kids - Which to Start On",
+      "summary": "Most kids do better starting on spinning gear than a fly rod. Why it works, when to cross over to fly fishing, and how to make the switch stick.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/Spin_fishing.jpg?v=1786559080",
+      "pubDate": "Mon, 28 Dec 2026 03:22:49 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/start-them-on-a-spinning-rod#202612280322"
     }
   ],
   "seen_new": [
