@@ -123,10 +123,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/planning-a-bucket-list-fly-fishing-trip-frontiers-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tight-line-dry-dropper-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-reels-part-3-drag-systems-fly-fishing-insider-podcast",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-flies-on-a-mono-rig-fly-fishing-insider-podcast-blog-and-shop"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-flies-on-a-mono-rig-fly-fishing-insider-podcast-blog-and-shop",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/small-stream-leader-formula-fly-fishing-insider-podcast-blog-and-shop"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/small-stream-leader-formula-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fall-brown-trout-streamer-release",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/the-strawberry-pinnacles-utah-a-complete-fly-fishing-guide",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/arcteryx-gore-tex-shell-jacket-review",
@@ -859,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop",
-      "title": "Planning Your First Fly Fishing Trip to Montana",
-      "summary": "What to know before your first Montana fly fishing trip: when to go, which rivers suit a first visit, and what to actually pack.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/Montana_River.png?v=1757295486",
-      "pubDate": "Tue, 22 Dec 2026 21:05:35 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/making-your-first-fly-fishing-trip-to-montana-fly-fishing-insider-podcast-blog-and-shop#202612222105"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/tenkara-signature-patterns-ichiban-kebari",
       "title": "Ichiban Kebari and Tenkara Signature Flies | FFIP",
       "summary": "The Ichiban Kebari, Utah Killer Bug and Killer Bugger: what each tenkara signature fly is, who created it, and how to fish each one well on a fixed line.",
@@ -1097,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/dries-on-mono-rig-cover-landscape-r2.png?v=1789786092",
       "pubDate": "Fri, 01 Jan 2027 16:07:58 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-flies-on-a-mono-rig-fly-fishing-insider-podcast-blog-and-shop#202701011607"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/small-stream-leader-formula-fly-fishing-insider-podcast-blog-and-shop",
+      "title": "Small Stream Leader Formula for Brushy Brook Trout Creeks",
+      "summary": "A small stream leader for brushy creeks should be short and stout: 6 to 7.5 feet, a heavy butt and 4X tippet. Get my formula and how to fish it in tight cover.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/small-stream-leader-cover-landscape.png?v=1789785898",
+      "pubDate": "Fri, 01 Jan 2027 21:51:20 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/small-stream-leader-formula-fly-fishing-insider-podcast-blog-and-shop#202701012151"
     }
   ],
   "seen_new": [
