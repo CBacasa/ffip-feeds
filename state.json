@@ -125,10 +125,10 @@
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-fishing-reels-part-3-drag-systems-fly-fishing-insider-podcast",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/dry-flies-on-a-mono-rig-fly-fishing-insider-podcast-blog-and-shop",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/small-stream-leader-formula-fly-fishing-insider-podcast-blog-and-shop",
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fall-brown-trout-streamer-release"
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fall-brown-trout-streamer-release",
+    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/the-strawberry-pinnacles-utah-a-complete-fly-fishing-guide"
   ],
   "queue": [
-    "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/the-strawberry-pinnacles-utah-a-complete-fly-fishing-guide",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/arcteryx-gore-tex-shell-jacket-review",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/how-do-you-land-a-fish-with-no-reel-small-medium-and-oh-no-big",
     "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/get-more-enjoyment-out-of-fly-fishing-fly-fishing-insider-podcast",
@@ -859,14 +859,6 @@
   ],
   "items": [
     {
-      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach",
-      "title": "Tenkara Pocket Water Tactics | FFIP",
-      "summary": "How to read pocket water for tenkara: break the stream into 15-foot squares, fish near to far, match the kebari to each pocket, and move to catch more trout.",
-      "image": "http://ffipodcast.com/cdn/shop/articles/tenkara-23-pocket-water.jpg?v=1797996876",
-      "pubDate": "Wed, 23 Dec 2026 15:15:03 +0000",
-      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/reading-pocket-water-for-tenkara-reach#202612231515"
-    },
-    {
       "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fly-casting-mistakes-energy-in-your-loop-fly-fishing-insider-podcast-blog-and-shop",
       "title": "Fly Casting Mistakes: Diagnose Your Loop With Video Drills",
       "summary": "Fly casting mistakes like creep and an early stop cause tailing loops and weak casts. Learn to spot both on video and fix them in one 20-minute practice.",
@@ -1097,6 +1089,14 @@
       "image": "http://ffipodcast.com/cdn/shop/articles/IMG_2878.jpg?v=1789697589",
       "pubDate": "Sat, 02 Jan 2027 03:42:57 +0000",
       "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/fall-brown-trout-streamer-release#202701020342"
+    },
+    {
+      "url": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/the-strawberry-pinnacles-utah-a-complete-fly-fishing-guide",
+      "title": "Strawberry Reservoir and Pinnacles Fly Fishing Guide - Utah",
+      "summary": "Fly fish Strawberry Reservoir and the Strawberry River at the Pinnacles, Utah: access, the cutthroat slot limit, tributary closures, mussel rules and tactics.",
+      "image": "http://ffipodcast.com/cdn/shop/articles/IMG_4414_cd4b0756-3500-48be-9d4e-fc40fd3b4cc2.jpg?v=1788125928",
+      "pubDate": "Sat, 02 Jan 2027 14:51:34 +0000",
+      "guid": "https://ffipodcast.com/blogs/fly-fishing-insider-podcast-blog/the-strawberry-pinnacles-utah-a-complete-fly-fishing-guide#202701021451"
     }
   ],
   "seen_new": [
